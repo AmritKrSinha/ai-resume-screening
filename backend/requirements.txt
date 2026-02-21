@@ -1,0 +1,24 @@
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+cors==1.0.1
+
+# Database
+supabase==1.2.0
+psycopg2-binary==2.9.9
+
+# PDF Processing
+pdfplumber==0.10.3
+pypdf2==3.0.1
+
+# AI/ML
+google-generativeai==0.3.0
+sentence-transformers==2.2.2
+numpy==1.24.3
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.0
+httpx==0.25.1
+uuid==1.30
